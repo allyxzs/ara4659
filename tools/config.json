@@ -1,0 +1,33 @@
+{
+ "n": 4659,
+ "name": "DIY Solar Energy Curator",
+ "function": "diy solar energy curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#9bf6ff",
+ "layout": "dial",
+ "port": 46590,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (solar setups)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"16\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\"/><path d=\"M60 20 v10 M60 74 v10 M28 52 h10 M82 52 h10 M38 30 l7 7 M75 67 l7 7 M82 30 l-7 7 M45 67 l-7 7 M34 100 h52 M44 92 h32\" stroke=\"#9bf6ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
